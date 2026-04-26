@@ -1,5 +1,5 @@
 import './index.css' 
-import AnimationCards from './components/AnimationCards'
+import AnimationCards from './Components/AnimationCards'
 
 export default function App() {
   return (
